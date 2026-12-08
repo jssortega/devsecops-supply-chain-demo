@@ -16,3 +16,12 @@ jobs:
 
       - name: Package source
         run: tar -czf robot-demo.tar.gz robot_node.py
+
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: robot-demo.tar.gz
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robot-demo
+          path: robot-demo.tar.gz
