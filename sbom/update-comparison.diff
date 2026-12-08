@@ -1,0 +1,22 @@
+--- sbom/image.tsv	2026-12-08 17:51:07.192593089 +0100
++++ sbom/image-v2.tsv	2026-12-08 17:54:00.673233517 +0100
+@@ -251,7 +251,7 @@
+ g++-x86-64-linux-gnu	4:13.2.0-7ubuntu1
+ gzip	1.12-1ubuntu3.2
+ hostname	3.23+nmu2ubuntu2
+-humanize	4.9.0
++humanize	4.10.0
+ importlib-metadata	4.12.0
+ iniconfig	1.1.1
+ init-system-helpers	1.66ubuntu1
+@@ -13217,8 +13217,8 @@
+ /opt/ros/jazzy/tools/fastdds/shm/parser.py	
+ /opt/ros/jazzy/tools/fastdds/xml_ci/parser.py	
+ /opt/ros/jazzy/tools/fastdds/xml_ci/validate.py	
+-/opt/venv/lib/python3.12/site-packages/humanize-4.9.0.dist-info/METADATA	
+-/opt/venv/lib/python3.12/site-packages/humanize-4.9.0.dist-info/RECORD	
++/opt/venv/lib/python3.12/site-packages/humanize-4.10.0.dist-info/METADATA	
++/opt/venv/lib/python3.12/site-packages/humanize-4.10.0.dist-info/RECORD	
+ /opt/venv/lib/python3.12/site-packages/pip-24.0.dist-info/METADATA	
+ /opt/venv/lib/python3.12/site-packages/pip-24.0.dist-info/RECORD	
+ /opt/venv/lib/python3.12/site-packages/pip-24.0.dist-info/top_level.txt	
