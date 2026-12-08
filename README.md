@@ -128,3 +128,15 @@ Como riesgos restantes, los escáneres no garantizan la detección de vulnerabil
 Antes de autorizar un despliegue deberán corregirse o justificarse los riesgos, verificarse el artefacto exacto que se pretende desplegar y realizarse las validaciones de seguridad correspondientes.
 
 No se autoriza el despliegue en un robot físico.
+
+## 10. Uso de inteligencia artificial
+
+Durante la realización de esta práctica se ha utilizado ChatGPT (OpenAI) como herramienta de apoyo para:
+
+- Comprender conceptos y herramientas de DevSecOps.
+- Asistir en la configuración de herramientas y workflows.
+- Identificar y resolver errores durante la ejecución.
+- Interpretar los resultados de los análisis de seguridad.
+- Estructurar y redactar la documentación del proyecto.
+
+La IA se ha utilizado como recurso de asistencia y aprendizaje, sin sustituir la ejecución práctica ni la comprobación de los resultados por parte del autor.
